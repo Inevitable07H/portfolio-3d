@@ -6,7 +6,7 @@ import Header from "@/components/Header";
 import CustomCursor from "@/components/CustomCursor";
 import EpicScene from "@/components/Scene";
 import Intro from "@/components/Intro";
-import { Experience } from "@/components/Experience";
+import { Experience, FeaturedProjects } from "@/components/Experience";
 import Achievements from "@/components/Achievements";
 import Skills from "@/components/Skills";
 import Contact from "@/components/Contact";
@@ -93,8 +93,9 @@ export default function Home() {
           {/* SECTIONS */}
           <div className="relative z-10 bg-gradient-to-b from-transparent via-[#030014] to-[#030014]">
             <About />
-            <Education />
             <Experience />
+            <Education />
+            <FeaturedProjects />
 
             <Skills />
             <Volunteer />

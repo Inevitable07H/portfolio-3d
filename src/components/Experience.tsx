@@ -67,7 +67,7 @@ const ExperienceCard = ({ role, company, date, description, link, index }: any) 
     </motion.div>
 );
 
-const ProjectCard = ({ title, date, description, tags, link, index }: any) => (
+const ProjectCard = ({ title, description, tech, link, index }: any) => (
     <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -100,7 +100,7 @@ const ProjectCard = ({ title, date, description, tags, link, index }: any) => (
 
         <div className="relative z-10">
             <div className="flex flex-wrap gap-2">
-                {tags?.map((tag: string, i: number) => (
+                {tech?.map((tag: string, i: number) => (
                     <span
                         key={i}
                         className="px-3 py-1 rounded-full text-xs font-medium bg-gradient-to-r from-purple-500/10 to-cyan-500/10 border border-white/10 text-gray-300"
@@ -124,6 +124,13 @@ export const Experience = () => {
                 </div>
             </Section>
 
+        </div>
+    );
+};
+
+export const FeaturedProjects = () => {
+    return (
+        <div className="relative">
             <Section title="Featured Projects" id="projects">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {PROJECTS.map((project, index) => (

@@ -3,7 +3,7 @@ import { Github, Linkedin, Mail, FileText, ExternalLink, Award, Users, Cpu, Trop
 export const PROFILE = {
   name: "Vighnesh Chejara",
   headline: "Focused On Growth, Fueled By Innovation.",
-  summary: "Driven engineer focused on AI, IoT, and full-stack development. Passionate about building scalable solutions, from autonomous driving tech to cognitive recovery apps. Always exploring new horizons in software innovation.",
+  summary: "Cybersecurity Engineer at Tata Consultancy Services with experience in application security, software development, and agentic AI. I combine hands-on assessment and remediation experience with a background in Python, full-stack development, and AI-enabled applications. I enjoy building practical, reliable tools and collaborating across technical teams.",
   email: "Vighnesh2464004@gmail.com",
   social: [
     {
@@ -22,49 +22,77 @@ export const PROFILE = {
       icon: Mail,
     },
   ],
-  resume: "https://autumn-haze-426.linkyhost.com", // Placeholder
+  resume: "https://old-feather-822.linkyhost.page", // Placeholder
 };
 
 export const EDUCATION = [
   {
-    institution: "Ghanshaymdas Saraf College", // Placeholder as exact details weren't verifiable
-    degree: "BSc in Information Technology",
-    CGPA: "CGPA: 9.75",
-    duration: "2023 - 2025",
+    institution: "SRM Institute of Science and Technology",
+    degree: "Master of Computer Applications (MCA)",
+    CGPA: "",
+    duration: "Oct 2025 - Present",
   },
   {
-    institution: "Durgadevi Saraf College", // Placeholder as exact details weren't verifiable
-    degree: "12th Standard",
+    institution: "Ghanshyamdas Saraf College, Mumbai",
+    degree: "BSc in Information Technology",
+    CGPA: "CGPA: 9.75",
+    duration: "2022 - 2025",
+  },
+  {
+    institution: "Ghanshyamdas Saraf College, Mumbai",
+    degree: "HSC (12th)",
     CGPA: "Percentage: 89%",
     duration: "2022",
   },
   {
-    institution: "St.Xaviers High School,Borivali(East)", // Placeholder as exact details weren't verifiable
-    degree: "10th Standard",
+    institution: "St. Xavier's High School",
+    degree: "SSC (10th)",
     CGPA: "Percentage: 86.20%",
     duration: "2020",
   }
-  // Add more if needed
 ];
 
 export const EXPERIENCE = [
   {
-    company: "Tata Consultancy Services (TCS)",
+    company: "Tata Consultancy Services (TCS) | CTO Project",
+    role: "Cybersecurity Engineer",
+    date: "Jun 2026 - Present",
+    description: "Performed application security assessments across 15+ modules, features, and applications, identifying and validating 80+ genuine vulnerabilities. Focused on web application authentication, authorization, and access control, and supported remediation validation.",
+  },
+  {
+    company: "Tata Consultancy Services (TCS) | Ignite, Batch B47",
     role: "Graduate Trainee",
-    date: "Jan 2026 - Present.",
-    description: "",
-    isPlaceholder: true, // Flag to style differently
+    date: "Jan 2026 - May 2026",
+    description: "Completed the TCS Ignite training program across multiple technology domains. Led CyberCraft, an AI-assisted SOC simulation and training platform, as an incubator project.",
   },
   {
     company: "26ideas",
-    role: "Software Developer Intern",
-    date: "Apr 2024 – Jun 2024",
-    description: "Developed an NLP-based Resume Parser and automated Meeting Summary Generator. Optimized internal tools to enhance UI/UX efficiency.",
+    role: "Developer Intern",
+    date: "Apr 2024 - Jun 2024",
+    description: "Developed an AI-assisted meeting summary workflow with email distribution and contributed to a resume parsing solution. Built front-end components and supported UI design using Next.js and TypeScript.",
     link: "https://withered-feather-76.linkyhost.com"
-  },
+  }
 ];
 
 export const PROJECTS = [
+  {
+    title: "Cipher: Terminal Security Assessment Tool",
+    description: "A terminal-based application security assessment tool with codebase and web assessment modes.",
+    tech: ["Python", "CLI", "Groq API"],
+    link: "https://github.com/Inevitable07H/cipher-project",
+  },
+  {
+    title: "Secrets Scanner: Static Analysis and Secret Detection",
+    description: "A static analysis and secret detection project with redacted reporting and scan comparisons.",
+    tech: ["Static Analysis", "Secret Detection"],
+    link: "https://github.com/Inevitable07H/secrets-scanner",
+  },
+  {
+    title: "Vulnerability Scanner: JWT and IDOR Testing Toolkit",
+    description: "An application security testing toolkit covering token and object-access assessments.",
+    tech: ["Application Security", "JWT", "IDOR"],
+    link: "https://github.com/Inevitable07H/vuln-scanner",
+  },
   {
     title: "Dr. Driving",
     description: "Advanced driver-assistance system (ADAS) focusing on vehicle safety and automation.",
@@ -126,14 +154,32 @@ export const PROJECTS = [
 
 export const SKILLS = {
   technical: [
-    "Python", "Java", "C++", "React.js", "Next.js", "Three.js", "IoT Development", "NLP", "Vibe Coding."
+    "Python", "Java", "JavaScript", "TypeScript", "C++", "React", "Next.js", "Three.js",
+    "Django", "Django REST Framework", "Django Channels", "IoT Development", "NLP"
   ],
   tools: [
-    "Git", "VS Code", "Docker", "Figma", "Linux", "ADK(Agent Development Kit by Google.)"
+    "Burp Suite", "Nuclei", "ffuf", "Subfinder", "httpx", "gau", "Dirsearch", "Garak",
+    "Kali Linux", "Git", "Docker", "VS Code", "Figma", "Ollama", "Groq API"
   ],
-  soft: [
-    "Leadership", "Communication", "Team Management", "Problem Solving"
-  ]
+  groups: [
+    {
+      title: "Application Security",
+      items: ["Web Application Penetration Testing", "VAPT", "OWASP Top 10", "IDOR", "BOLA", "Authentication and Authorization Testing", "Reconnaissance", "Static Analysis", "Secrets Detection", "LLM Red Teaming"]
+    },
+    {
+      title: "Identity and Protocols",
+      items: ["OAuth 2.0", "OpenID Connect", "JWT", "Keycloak"]
+    },
+    {
+      title: "Agentic AI",
+      items: ["MCP", "A2A Protocol", "Google ADK", "Multi-Agent Systems", "LangChain", "LangGraph", "RAG", "Context Engineering", "Prompt Engineering"]
+    },
+    {
+      title: "Data, Infrastructure and Testing",
+      items: ["PostgreSQL", "MySQL", "Redis", "Celery", "Jest", "Vitest", "Playwright", "Integration Testing"]
+    }
+  ],
+  soft: ["Leadership", "Communication", "Team Management", "Problem Solving"]
 };
 
 export const VOLUNTEER = [
@@ -185,12 +231,37 @@ export const VOLUNTEER = [
 
 export const AWARDS = [
   {
-    title: "Best Student in Self Finance Course",
-    date: "January 2025",
+    title: "Ignite Champion Award",
+    date: "2026",
+    organization: "TCS Ignite Program, Batch B47",
+  },
+  {
+    title: "Winner, Inter-Collegiate Aavishkar Competition",
+    date: "",
+    organization: "Mumbai University",
+  },
+  {
+    title: "Best Project Award for Dr. Drivings",
+    date: "",
+    organization: "BSc Information Technology, Third Year",
+  },
+  {
+    title: "Best Student, Self-Finance Course",
+    date: "2024",
     organization: "Ghanshaymdas Saraf College",
     image: "/awards/best_student1.jpeg",
     image1: "/awards/best_student2.jpeg",
     image2: "/awards/best_student3.jpeg",
+  },
+  {
+    title: "Academic Rank",
+    date: "",
+    organization: "1st in Semesters 4 and 5, 2nd in Semesters 1 to 3",
+  },
+  {
+    title: "Gold Medalist, World Scholar's Cup",
+    date: "2019",
+    organization: "World Scholar's Cup",
   }
 ];
 

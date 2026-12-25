@@ -43,10 +43,10 @@ export default function Education() {
                                     <GraduationCap size={20} className="text-blue-400" />
                                     {edu.degree}
                                 </div>
-                                <div className="flex items-center gap-2 text-gray-300 text-lg">
+                                {edu.CGPA && <div className="flex items-center gap-2 text-gray-300 text-lg">
                                     <BadgeCheck size={20} className="text-blue-400" />
                                     {edu.CGPA}
-                                </div>
+                                </div>}
                             </div>
                         </motion.div>
                     ))}
